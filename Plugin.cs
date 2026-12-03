@@ -13,11 +13,12 @@ using Object = UnityEngine.Object;
 namespace SummonNPC;
 
 [BepInPlugin(PluginGuid, PluginName, PluginVersion)]
+[BepInIncompatibility("com.thedefside.betterstaves")]
 public sealed class SummonNpcPlugin : BaseUnityPlugin
 {
     internal const string PluginGuid = "com.summonnpc.valheim";
     internal const string PluginName = "SummonNPC";
-    internal const string PluginVersion = "0.7.0";
+    internal const string PluginVersion = "0.7.1";
     internal static readonly string SummonPrefabName = "SummonNPC_Summon";
     private static readonly string[] ExcludedPrefabPrefixes =
         { "FW", "SP", "Goblin", "Charred", "Dverger", "Jotun", "StoneGolem" };
